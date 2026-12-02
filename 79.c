@@ -1,0 +1,15 @@
+#include <stdio.h>
+int main()
+{
+    int n, rem, sum = 0;
+    printf("Enter a three digit number: ");
+    scanf("%d", &n);
+    while (n != 0)
+    {
+        rem = n % 10;
+        sum = sum + (rem * rem * rem);
+        n = n / 10;
+    }
+    printf("Sum of cubes = %d", sum);
+    return 0;
+}
